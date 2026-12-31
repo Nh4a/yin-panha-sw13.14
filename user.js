@@ -15,6 +15,8 @@ app.get("/", (req, res) => {
   res.render(path.join(__dirname, "public", "index.htmll"));
 });
 
-app.listen(PORT, () => {
-  console.log(`http://localhost:${PORT}`);
-});
+// app.listen(PORT, () => {
+//   console.log(`http://localhost:${PORT}`);
+// });
+
+module.exports = app;
